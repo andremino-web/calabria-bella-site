@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680">
+  <defs>
+    <linearGradient id="table" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a2a1d"/>
+      <stop offset="1" stop-color="#251a11"/>
+    </linearGradient>
+    <radialGradient id="crust" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.72" stop-color="#e8b568"/>
+      <stop offset="0.88" stop-color="#d4943f"/>
+      <stop offset="1" stop-color="#b97b2e"/>
+    </radialGradient>
+    <radialGradient id="cheese" cx="0.45" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#f7e6b8"/>
+      <stop offset="1" stop-color="#e7c471"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="680" fill="url(#table)"/>
+  <g stroke="#f3e4c8" stroke-width="1.5" opacity="0.06">
+    <path d="M0 120 H800M0 260 H800M0 400 H800M0 540 H800"/>
+  </g>
+
+  <g opacity="0.5" fill="#f0b45a">
+    <circle cx="400" cy="360" r="290" fill="none" stroke="#f0b45a" stroke-width="1.2" stroke-dasharray="3 10"/>
+  </g>
+
+  <circle cx="400" cy="360" r="262" fill="#1a100a" opacity="0.5"/>
+  <circle cx="400" cy="350" r="250" fill="url(#crust)"/>
+  <circle cx="400" cy="350" r="208" fill="#b23a24"/>
+  <circle cx="400" cy="350" r="196" fill="url(#cheese)"/>
+
+  <g fill="#b23a24" opacity="0.92">
+    <circle cx="320" cy="270" r="26"/>
+    <circle cx="470" cy="250" r="22"/>
+    <circle cx="520" cy="380" r="26"/>
+    <circle cx="330" cy="430" r="24"/>
+    <circle cx="430" cy="420" r="20"/>
+    <circle cx="400" cy="310" r="18"/>
+    <circle cx="270" cy="370" r="20"/>
+    <circle cx="460" cy="320" r="16"/>
+  </g>
+  <g fill="#cf4a2c" opacity="0.85">
+    <circle cx="314" cy="264" r="9"/>
+    <circle cx="464" cy="244" r="8"/>
+    <circle cx="514" cy="374" r="9"/>
+    <circle cx="324" cy="424" r="8"/>
+    <circle cx="424" cy="414" r="7"/>
+  </g>
+
+  <g fill="#3f6b3a">
+    <path d="M370 350 C350 320 370 290 400 286 C400 314 390 338 370 350 Z"/>
+    <path d="M435 360 C462 340 480 356 484 378 C462 384 442 376 435 360 Z"/>
+    <path d="M356 390 C332 384 322 366 326 348 C344 354 356 368 356 390 Z"/>
+  </g>
+  <g fill="#2f5230" opacity="0.7">
+    <path d="M378 344 C372 326 384 312 398 308" stroke="#2f5230" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M446 366 C458 358 468 360 474 368" stroke="#2f5230" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g fill="none" stroke="#8c5a2e" stroke-width="2" opacity="0.5">
+    <path d="M152 350 C160 470 250 570 380 594"/>
+    <path d="M648 350 C640 450 580 540 490 580"/>
+  </g>
+
+  <g transform="translate(78 520) rotate(-24)">
+    <ellipse cx="95" cy="95" rx="88" ry="88" fill="#e9dcc6"/>
+    <circle cx="95" cy="95" r="70" fill="#d9a441"/>
+    <path d="M62 120 C70 90 100 80 128 90" stroke="#f6e3b0" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M80 130 C92 112 116 108 134 118" stroke="#f6e3b0" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
